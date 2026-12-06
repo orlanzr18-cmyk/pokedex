@@ -18,6 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
+    defaults:
+      run:
+        working-directory: pokedex-react
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -28,5 +31,5 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: pokedex-react/dist
       - uses: actions/deploy-pages@v4
