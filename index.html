@@ -1,1 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
 
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pokédex | Orlan</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1><span class="luz"></span> Pokédex</h1>
+        <form id="form">
+            <input id="busqueda" type="text" placeholder="Nombre o número (ej. pikachu, 25)" required>
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <main>
+        <p id="mensaje">Busca un Pokémon para empezar.</p>
+
+        <section id="resultado" class="tarjeta" hidden>
+            <h2 id="nombre"></h2>
+            <p id="tipos"></p>
+            <div id="sprites" class="sprites"></div>
+        </section>
+    </main>
+
+    <footer>Datos de PokéAPI · Hecho por Orlanxavier Iglesias</footer>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+
+</html>
